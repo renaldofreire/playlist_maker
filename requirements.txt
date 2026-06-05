@@ -1,0 +1,5 @@
+python-dotenv
+pylast
+mutagen
+thefuzz
+python-Levenshtein
