@@ -1,5 +1,33 @@
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.pyc
-.env
+*.pyo
+*.pyd
+
+# Virtual Environments
 venv/
+.venv/
+env/
+bin/
+lib/
+share/
+
+# Environment variables
+.env
+
+# OS generated files
 .DS_Store
+Thumbs.db
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
