@@ -1,5 +1,5 @@
 # Objective
-Implementar o Poweramp Smart Playlist Generator, uma ferramenta CLI em Python que automatiza a criação de playlists `.m3u8` para bibliotecas locais de música baseando-se nas faixas mais tocadas do Last.fm.
+Implementar o Playlist Maker, uma ferramenta CLI em Python que automatiza a criação de playlists `.m3u8` para bibliotecas locais de música baseando-se nas faixas mais tocadas do Last.fm.
 
 # Key Files & Context
 - `poweramp_playlist_maker/main.py`: Orquestrador principal e CLI.

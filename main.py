@@ -3,7 +3,7 @@ import os
 from modules import scanner, lastfm, track_matcher, playlist
 
 def main():
-    parser = argparse.ArgumentParser(description="Poweramp Smart Playlist Generator")
+    parser = argparse.ArgumentParser(description="Playlist Maker")
     parser.add_argument("--path", required=True, help="Path to your music library (artist folders)")
     parser.add_argument("--limit", type=int, default=15, help="Number of top tracks to fetch (default: 15)")
     parser.add_argument("--threshold", type=int, default=85, help="Matching threshold (0-100, default: 85)")

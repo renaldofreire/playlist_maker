@@ -1,4 +1,4 @@
-# Poweramp Smart Playlist Generator
+# Playlist Maker
 
 A CLI tool to automate the creation of `.m3u8` playlists for local music libraries based on Last.fm top tracks.
 
